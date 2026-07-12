@@ -34,8 +34,8 @@ Credit card fraud causes significant financial losses. Automatically flagging su
 | Metric | Score |
 |---|---|
 | Accuracy | 99.94% |
-| Precision (fraud class) | ~XX% |
-| Recall (fraud class) | ~XX% |
+| Precision (fraud class) | 90.91% |
+| Recall (fraud class) | 73.68% |
 
 > Fill in precision/recall for the fraud class specifically — these matter more than overall accuracy here.
 
