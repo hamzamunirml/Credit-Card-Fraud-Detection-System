@@ -8,6 +8,9 @@ A machine learning system that detects fraudulent credit card transactions using
 
 ---
 
+<img width="1600" height="1169" alt="image" src="https://github.com/user-attachments/assets/d17ab70e-b918-4a29-bc64-f67353d3e8cd" />
+
+
 ## 📌 Overview
 
 This project detects fraudulent transactions in credit card data, a classic imbalanced classification problem where fraud cases represent a tiny fraction of all transactions. A Random Forest model was trained and tuned to achieve high accuracy while maintaining strong recall on the minority (fraud) class.
@@ -60,6 +63,9 @@ Credit-Card-Fraud-Detection/
 ├── .gitattributes            # Git LFS config
 └── README.md
 ```
+
+## Live Demo
+👉https://credit-card-fraud-detection-system-veoc3sve3tamtrfeqm9uwg.streamlit.app/
 
 ## 🚀 How to Run
 
